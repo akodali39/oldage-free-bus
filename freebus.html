@@ -1,15 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Old Age Free Bus Service</title>
-    </head>
-    <body>  
-        <h1>
-        Old Age Free Bus Service
-        </h1>
-        <script src="freebus.js"></script>
-    </body>
- 
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KRU College Student Records</title>
+<style>
+body {
+  font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin: 20px;
+  background: linear-gradient(180deg, #f7fbff 0%, #ffffff 100%);
+  color: #222;
+}
+
+/* College info section */
+.college-info {
+  border-left: 6px solid #0b63d1;
+  padding: 12px 16px;
+  margin-bottom: 18px;
+  background: #f0f6ff;
+  border-radius: 6px;
+}
+
+.college-info h1 {
+  margin: 0;
+  font-size: 1.35em;
+  font-weight: 700;
+}
+
+.college-info p {
+  margin: 4px 0;
+  font-size: 0.95em;
+  color: #444;
+}
+
+/* Students container */
+.students {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 12px;
+}
+
+/* Each student card */
+.student {
+  padding: 14px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(20,30,60,0.06);
+  background: white;
+  border: 1px solid #e6eefc;
+}
+
+.student h2 {
+  font-size: 1.1em;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.student p {
+  margin: 3px 0;
+  font-size: 0.95em;
+}
+
+.label {
+  font-weight: 600;
+  color: #0b63d1;
+}
+</style>
+</head>
+<body>
+
+<div class="college-info">
+  <h1>KRU College of Engineering</h1>
+  <p><strong>College ID:</strong> KRU-ENG-001</p>
+  <p><strong>Affiliation:</strong> KRU</p>
+</div>
+
+<div class="students">
+
+  <div class="student">
+    <h2>Arjun Rao</h2>
+    <p><span class="label">College ID:</span> S2025001</p>
+    <p><span class="label">Branch:</span> Computer Science & Engineering</p>
+    <p><span class="label">Year of Joining:</span> 2023</p>
+    <p><span class="label">E-mail:</span> arjun.rao @example.com</p>
+  </div>
+
+  <div class="student">
+    <h2>Meera Iyer</h2>
+    <p><span class="label">College ID:</span> S2025002</p>
+    <p><span class="label">Branch:</span> Electronics & Communication Engineering</p>
+    <p><span class="label">Year of Joining:</span> 2022</p>
+    <p><span class="label">E-mail:</span> meera.iyer @example.com</p>
+  </div>
+
+  <div class="student">
+    <h2>Vikram Patel</h2>
+    <p><span class="label">College ID:</span> S2025003</p>
+    <p><span class="label">Branch:</span> Mechanical Engineering</p>
+    <p><span class="label">Year of Joining:</span> 2024</p>
+    <p><span class="label">E-mail:</span> vikram.patel @example.com</p>
+  </div>
+
+</div>
+
+</body>
 </html>
